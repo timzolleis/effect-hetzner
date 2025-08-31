@@ -1,0 +1,21 @@
+{
+  "name": "effect-hetzner",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "peerDependencies": {
+    "@effect/platform": "^0.90.6",
+    "effect": "^3.17.9"
+  },
+  "devDependencies": {
+    "effect": "^3.17.9",
+    "@effect/platform": "^0.90.6"
+  },
+  "packageManager": "pnpm@10.15.0"
+}
